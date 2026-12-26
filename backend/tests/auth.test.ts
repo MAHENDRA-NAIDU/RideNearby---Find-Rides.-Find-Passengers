@@ -140,12 +140,11 @@ describe('Milestone 3 - Authentication & Authorization Integration Tests', () =>
         role: 'ADMIN',
       });
 
-      expect(res.status).toBe(200);
-      // Role MUST remain PASSENGER
-      expect(res.body.data.user.role).toBe('PASSENGER');
+      expect(res.status).toBe(400);
+      expect(res.body.success).toBe(false);
 
       const user = await User.findOne({ phoneNumber: '+919845044444' });
-      expect(user?.role).toBe('PASSENGER');
+      expect(user).toBeNull();
     });
 
     it('should reject incorrect OTP', async () => {

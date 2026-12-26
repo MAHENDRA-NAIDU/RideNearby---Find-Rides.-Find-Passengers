@@ -24,7 +24,6 @@ export interface PublicVehicleLocationDTO {
   capacity?: number;
   driverId?: string;
   driverName?: string;
-  driverPhone?: string;
   routeName?: string;
   routeId?: string;
   direction?: string;
@@ -201,7 +200,7 @@ export class LocationService {
       Vehicle.find({ _id: { $in: vehicleIds }, verificationStatus: 'VERIFIED', isActive: true }).exec(),
       Driver.find({ _id: { $in: driverIds }, dutyStatus: 'ON_DUTY', verificationStatus: 'VERIFIED' })
         .populate('selectedRouteId', 'name')
-        .populate('userId', 'name phoneNumber')
+        .populate('userId', 'name')
         .exec(),
     ]);
 
@@ -225,7 +224,6 @@ export class LocationService {
           capacity: v.capacity,
           driverId: d._id.toString(),
           driverName: driverUser?.name || 'Local Driver',
-          driverPhone: driverUser?.phoneNumber || '',
           routeName: route ? route.name : undefined,
           routeId: d.selectedRouteId ? (route?._id?.toString() || d.selectedRouteId.toString()) : undefined,
           direction: d.selectedDirection,
