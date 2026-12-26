@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <rect width="48" height="48" rx="12" fill="#243D32" />
+  <!-- Wheel left -->
+  <circle cx="16" cy="34" r="5" fill="#F3EBDD" />
+  <circle cx="16" cy="34" r="2.5" fill="#243D32" />
+  <!-- Wheel right -->
+  <circle cx="32" cy="34" r="5" fill="#F3EBDD" />
+  <circle cx="32" cy="34" r="2.5" fill="#243D32" />
+  <!-- Cabin body -->
+  <path d="M12 28 L14 18 C14.5 15 16.5 14 20 14 L28 14 C32 14 34.5 16 35.5 19 L37 28 Z" fill="#89977A" />
+  <!-- Windshield -->
+  <path d="M26 17 L33 19 L34 25 L26 25 Z" fill="#F3EBDD" opacity="0.9" />
+  <!-- Headlight & Passenger pin accent -->
+  <circle cx="38" cy="27" r="2" fill="#B7473D" />
+  <!-- Pin beacon -->
+  <path d="M24 8 C22.3 8 21 9.3 21 11 C21 13.2 24 16 24 16 C24 16 27 13.2 27 11 C27 9.3 25.7 8 24 8 Z" fill="#B7473D" />
+</svg>

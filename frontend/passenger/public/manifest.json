@@ -1,0 +1,18 @@
+{
+  "name": "RideNearby — Find Rides. Find Passengers",
+  "short_name": "RideNearby",
+  "description": "Direct zero-commission local town transit connecting passengers with nearby autos, cabs, and bikes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F3EA",
+  "theme_color": "#2B1D16",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
